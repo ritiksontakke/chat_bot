@@ -1,0 +1,25 @@
+cinema-ticket-project/
+│
+├── src/
+│   ├── config/
+│   │   └── settings.py
+│   │
+│   ├── database/
+│   │   ├── connection.py
+│   │   └── models.py
+│   │
+│   ├── ingestion/
+│   │   ├── csv_loader.py
+│   │   ├── validator.py
+│   │   └── transformer.py
+│   │
+│   └── main.py
+│
+├── data/
+│   └── cinema_tickets.csv
+│
+├── .env
+├── requirements.txt
+└── README.md
+
+Ritik1707@s
